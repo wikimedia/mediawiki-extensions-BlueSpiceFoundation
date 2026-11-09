@@ -2,16 +2,31 @@
 
 namespace BlueSpice\Special;
 
+use BlueSpice\UtilityFactory;
+use MediaWiki\Config\Config;
+use MediaWiki\Config\ConfigFactory;
 use MediaWiki\Html\Html;
 use MediaWiki\Json\FormatJson;
+use MediaWiki\SpecialPage\SpecialPage;
 
-class Credits extends \BlueSpice\SpecialPage {
+class Credits extends SpecialPage {
 
 	/** @var array */
 	private $aTranslators = [];
 
-	public function __construct() {
+	/** @var Config */
+	private Config $bsgConfig;
+
+	/**
+	 * @param UtilityFactory $utilityFactory
+	 * @param ConfigFactory $configFactory
+	 */
+	public function __construct(
+		private readonly UtilityFactory $utilityFactory,
+		ConfigFactory $configFactory
+	) {
 		parent::__construct( 'SpecialCredits' );
+		$this->bsgConfig = $configFactory->makeConfig( 'bsg' );
 	}
 
 	/**
@@ -35,7 +50,7 @@ class Credits extends \BlueSpice\SpecialPage {
 		foreach ( $configNames as $cfgName ) {
 			$html .= Html::openElement( 'td' );
 			$html .= $this->renderNameList(
-				$this->getConfig()->get( $cfgName )
+				$this->bsgConfig->get( $cfgName )
 			);
 			$html .= Html::closeElement( 'td' );
 		}
@@ -54,7 +69,7 @@ class Credits extends \BlueSpice\SpecialPage {
 		$html .= Html::closeElement( 'td' );
 		$html .= Html::openElement( 'td' );
 		$html .= $this->renderNameList(
-			$this->getConfig()->get( 'CreditsTranslation' )
+			$this->bsgConfig->get( 'CreditsTranslation' )
 		);
 		$html .= Html::closeElement( 'td' );
 		$html .= Html::closeElement( 'tr' );
@@ -98,8 +113,7 @@ class Credits extends \BlueSpice\SpecialPage {
 	 * @return array
 	 */
 	protected function getTranslatorsList() {
-		$cacheHelper = $this->services->getService( 'BSUtilityFactory' )
-			->getCacheHelper();
+		$cacheHelper = $this->utilityFactory->getCacheHelper();
 		$key = $cacheHelper->getCacheKey(
 			'BlueSpice',
 			'Credits',
@@ -129,8 +143,8 @@ class Credits extends \BlueSpice\SpecialPage {
 	 */
 	protected function generateTranslatorsList() {
 		$aPaths = [
-			$this->getConfig()->get( 'ExtensionDirectory' ),
-			$this->getConfig()->get( 'StyleDirectory' ),
+			$this->bsgConfig->get( 'ExtensionDirectory' ),
+			$this->bsgConfig->get( 'StyleDirectory' ),
 		];
 
 		$translators = [];
