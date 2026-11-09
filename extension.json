@@ -114,7 +114,13 @@
 		"includes/ServiceWiring.php"
 	],
 	"SpecialPages": {
-		"SpecialCredits": "\\BlueSpice\\Special\\Credits",
+		"SpecialCredits": {
+			"class": "\\BlueSpice\\Special\\Credits",
+			"services": [
+				"BSUtilityFactory",
+				"ConfigFactory"
+			]
+		},
 		"WikiAdmin": "SpecialWikiAdmin"
 	},
 	"APIModules": {
