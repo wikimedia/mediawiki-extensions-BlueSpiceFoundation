@@ -120,8 +120,7 @@
 				"BSUtilityFactory",
 				"ConfigFactory"
 			]
-		},
-		"WikiAdmin": "SpecialWikiAdmin"
+		}
 	},
 	"APIModules": {
 		"bs-interwiki-store": "BSApiInterwikiStore",
@@ -344,8 +343,7 @@
 		]
 	},
 	"ExtensionMessagesFiles": {
-		"CreditsAlias": "languages/BlueSpice.Credits.alias.php",
-		"WikiAdminAlias": "languages/BlueSpice.WikiAdmin.alias.php"
+		"CreditsAlias": "languages/BlueSpice.Credits.alias.php"
 	},
 	"HookHandlers": {
 		"mediawikiservices": {
@@ -751,7 +749,6 @@
 		"BsStringHelper": "includes/utility/StringHelper.class.php",
 		"BsTagFinder": "includes/utility/TagFinder.class.php",
 		"ViewBaseElement": "includes/outputhandler/views/view.BaseElement.php",
-		"SpecialWikiAdmin": "includes/specials/SpecialWikiAdmin.class.php",
 		"BSTemplateHelper": "includes/TemplateHelper.php",
 		"BSTasksApiSpec": "includes/utility/BSTasksApiSpec.php",
 		"BSMigrateSettings": "maintenance/BSMigrateSettings.php",
