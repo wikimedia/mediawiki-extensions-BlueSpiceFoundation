@@ -425,7 +425,7 @@ $GLOBALS[ 'bsgPermissionConfigDefault' ] = [
 	],
 	"sendemail" => [
 		"type" => 'global',
-		"roles" => [ 'maintenanceadmin' ]
+		"roles" => [ 'admin', 'maintenanceadmin', 'reader' ]
 	],
 	"suppressredirect" => [
 		"type" => 'global',
