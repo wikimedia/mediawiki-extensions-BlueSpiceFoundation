@@ -47,4 +47,13 @@ class Logo extends StringSetting implements IOverwriteGlobal {
 	public function getGlobalName() {
 		return 'wgLogo';
 	}
+
+	/**
+	 * Logo is managed by FlexiSkin
+	 *
+	 * @return bool
+	 */
+	public function isHidden() {
+		return true;
+	}
 }
