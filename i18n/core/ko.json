@@ -97,6 +97,7 @@
 	"right-wikiadmin": "사용자 관리, 권한 설정, 전역 설정 변경(블루스파이스 확장 기능)과 같은 관리 작업을 수행",
 	"bs-notifications-agent-anon": "익명 사용자",
 	"protect-level-editor": "편집자와 관리자만 허용",
+	"restriction-level-editor": "편집자 보호됨",
 	"right-editor": "역할 시스템이 활성화되면 편집자 제한이 설정된 보호된 문서에 대해 \"편집자\" 역할의 모든 권한을 부여받음",
 	"action-editor": "역할 시스템이 활성화되면 편집자 제한이 설정된 보호된 문서에 대해 \"편집자\" 역할의 모든 권한을 부여받음",
 	"bs-pref-fileextensions-help": "위키에 업로드할 수 있는 파일 형식입니다. 일부 형식(예: HTML, JavaScript, PHP, CGI, exe)은 여기에 나열되어 있더라도 보안상의 이유로 업로드가 허용되지 않습니다.",
@@ -110,6 +111,5 @@
 	"bs-permission-role-reviewer": "검토자",
 	"bs-permission-role-admin": "관리자",
 	"bs-title-warning": "경고",
-	"bs-title-success": "성공",
-	"restriction-level-editor": "편집자 보호됨"
+	"bs-title-success": "성공"
 }
