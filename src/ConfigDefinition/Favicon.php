@@ -47,4 +47,13 @@ class Favicon extends StringSetting implements IOverwriteGlobal {
 	public function getGlobalName() {
 		return 'wgFavicon';
 	}
+
+	/**
+	 * Favicon is managed by FlexiSkin
+	 *
+	 * @return bool
+	 */
+	public function isHidden() {
+		return true;
+	}
 }
