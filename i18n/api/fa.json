@@ -21,7 +21,7 @@
 	"bs-wikipage-tasks-setcategories-success": "رده‌ها با موفقیت تعیین شده‌اند.",
 	"apihelp-bs-wikisubpage-treestore-summary": "زیرصفحه‌های یک ویکی‌صفحهٔ مشخص را فهرست می‌کند",
 	"apihelp-bs-wikisubpage-treestore-param-node": "عنوان ویکی‌صفحهٔ مورد نظر با پیشوند",
-	"apihelp-bs-wikisubpage-treestore-param-options": "فهرست گزینه ها",
+	"apihelp-bs-wikisubpage-treestore-param-options": "فهرست گزینه‌ها",
 	"apihelp-bs-upload-license-store-summary": "تمام مجوزهای در دسترس برای بارگذاری یک پرونده را فهرست می‌کند",
 	"bs-wikipage-tasks-error-page-read-not-allowed": "شما مجاز به خواندن صفحهٔ «$1» نیستید.",
 	"bs-wikipage-tasks-error-nothingtoremove": "هیچ رده‌ای برای حذف نیست.",
