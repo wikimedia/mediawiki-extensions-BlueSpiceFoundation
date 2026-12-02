@@ -127,5 +127,6 @@
 	"bs-permission-role-reviewer": "审核者",
 	"bs-permission-role-admin": "管理员",
 	"bs-title-warning": "警告",
-	"bs-title-success": "成功"
+	"bs-title-success": "成功",
+	"restriction-level-editor": "编辑者保护"
 }
