@@ -92,6 +92,7 @@
 	"right-wikiadmin": "konfiguracija (razširitve BlueSpice)",
 	"bs-notifications-agent-anon": "anonimni uporabnik",
 	"protect-level-editor": "Dovoli samo urejevalcem in administratorjem",
+	"restriction-level-editor": "dovoljeno za urejevalce",
 	"right-editor": "Pridobitev vseh dovoljenj vloge »urejevalec« za zaščitene strani pri omejitvi urejevalcev, ko je aktiviran sistem vlog",
 	"action-editor": "pridobitev vseh dovoljenj vloge »urejevalec« za zaščitene strani pri omejitvi urejevalcev, ko je aktiviran sistem vlog",
 	"bs-pref-fileextensions-help": "Vrste datotek, ki jih je mogoče naložiti v viki. Nekatere vrste (npr. html, js, php, cgi, exe) iz varnostnih razlogov niso dovoljene, tudi če so bile dodane tukaj.",
@@ -99,6 +100,5 @@
 	"bs-dynamic-settings-error-config-file-could-not-be-written": "Konfiguracijske datoteke $1 ni bilo mogoče zapisati!",
 	"bs-pref-logopath-help": "Logotip mora biti shranjen v mapi /w/images vaše namestitve. Če ga shranite v mapo /w/skins vaše namestitve BlueSpice, ga lahko prepiše nadgradnja.",
 	"bs-pref-faviconpath-help": "Zaznamka mora biti shranjena v mapi /w/images vaše namestitve. Če jo shranite v mapo /w/skins vaše namestitve BlueSpice, ga lahko prepiše nadgradnja. Zaznamke imajo pripono datoteke .ico.",
-	"bs-exttype-bluespice-assets": "Sredstva BlueSpice",
-	"restriction-level-editor": "dovoljeno za urejevalce"
+	"bs-exttype-bluespice-assets": "Sredstva BlueSpice"
 }
