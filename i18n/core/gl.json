@@ -111,5 +111,6 @@
 	"bs-permission-role-reviewer": "Revisor",
 	"bs-permission-role-admin": "Administrador",
 	"bs-title-warning": "Aviso",
-	"bs-title-success": "Todo correcto"
+	"bs-title-success": "Todo correcto",
+	"restriction-level-editor": "limitado ós editores"
 }

@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Srf123",
 			"VASANTH S.N."
 		]
 	},
@@ -30,5 +31,6 @@
 	"bs-filesystemhelper-upload-local-error-create": "ಕಡತವನ್ನು ವಿಕಿಯಲ್ಲಿ ಸೃಜಿಸಲು ಸಾದ್ಯವಾಗಿಲ್ಲ.",
 	"bs-navigation-instructions": "ಸೂಚನೆಗಳು",
 	"bs-navigation-support": "ಬೆಂಬಲ",
-	"bs-navigation-contact": "ಸಂಪರ್ಕ"
+	"bs-navigation-contact": "ಸಂಪರ್ಕ",
+	"bs-ns": "ನಾಮವರ್ಗ"
 }
