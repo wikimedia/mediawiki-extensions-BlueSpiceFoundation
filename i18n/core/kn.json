@@ -13,6 +13,8 @@
 	"bs-extended-search-tooltip-fulltext": "ಪೂರ್ಣಪಠ್ಯ ಶೋಧನೆ",
 	"bs-extended-search-textfield-defaultvalue": "ಶೋಧಿಸು...",
 	"bs-extended-search-textfield-tooltip": "ವಿಕಿಯನ್ನು ಶೋಧಿಸು",
+	"bs-hours-duration": "{{PLURAL:$1|ಒಂದು ಗಂಟೆ|$1 ಗಂಟೆಗಳು}}",
+	"bs-mins-duration": "{{PLURAL:$1|ಒಂದು ನಿಮಿಷದ|$1 ನಿಮಿಷಗಳ}}",
 	"bs-secs-duration": "$1 {{PLURAL:$1|ಕ್ಷಣ|ಕ್ಷಣಗಳು}}",
 	"bs-now": "ಈಗ",
 	"bs-userpagesettings-legend": "ಬಳಕೆದಾರರ ಆಯ್ಕೆಗಳು",
