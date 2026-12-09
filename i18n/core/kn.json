@@ -32,5 +32,7 @@
 	"bs-navigation-instructions": "ಸೂಚನೆಗಳು",
 	"bs-navigation-support": "ಬೆಂಬಲ",
 	"bs-navigation-contact": "ಸಂಪರ್ಕ",
-	"bs-ns": "ನಾಮವರ್ಗ"
+	"bs-ns": "ನಾಮವರ್ಗ",
+	"bs-hours-duration": "{{PLURAL:$1|ಒಂದು ಗಂಟೆ|$1 ಗಂಟೆಗಳು}}",
+	"bs-mins-duration": "{{PLURAL:$1|ಒಂದು ನಿಮಿಷದ|$1 ನಿಮಿಷಗಳ}}"
 }
