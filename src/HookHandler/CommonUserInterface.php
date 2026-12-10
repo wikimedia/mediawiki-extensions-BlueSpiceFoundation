@@ -2,7 +2,6 @@
 
 namespace BlueSpice\HookHandler;
 
-use BlueSpice\ExtensionAttributeBasedRegistry;
 use MediaWiki\MediaWikiServices;
 use MWStake\MediaWiki\Component\CommonUserInterface\Hook\MWStakeCommonUILessVarsInit;
 
@@ -40,15 +39,6 @@ class CommonUserInterface implements MWStakeCommonUILessVarsInit {
 		$lessVars->setVar( 'bs-color-link-hover', '#006EFF' );
 		$lessVars->setVar( 'bs-color-link-new', '#B73A3A' );
 		$lessVars->setVar( 'bs-color-link-new-hover', '#E92121' );
-
-		// Override with values from registry - legacy
-		$registry = new ExtensionAttributeBasedRegistry(
-			'BlueSpiceFoundationLessVarsRegistry'
-		);
-
-		foreach ( $registry->getAllKeys() as $key ) {
-			$lessVars->setVar( $key, $registry->getValue( $key ) );
-		}
 
 		// For some reason this service can not be injected ate the time it is requried
 		$config = MediaWikiServices::getInstance()->getConfigFactory()->makeConfig( 'bsg' );
