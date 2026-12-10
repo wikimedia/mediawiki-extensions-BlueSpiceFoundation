@@ -167,6 +167,9 @@ class PermissionLockdown implements
 		}
 	}
 
+	/** @var User|null */
+	private ?User $maintenanceUser = null;
+
 	/**
 	 * @return User|null
 	 */
@@ -179,7 +182,11 @@ class PermissionLockdown implements
 		$user = $this->requestContext->getUser();
 		if ( $this->config->get( 'CommandLineMode' ) ) {
 			if ( !$user->isRegistered() ) {
-				return User::newSystemUser( User::MAINTENANCE_SCRIPT_USER, [ 'steal' => true ] );
+				// Cached: creating/stealing the system user is a DB round trip on every call
+				$this->maintenanceUser ??= User::newSystemUser(
+					User::MAINTENANCE_SCRIPT_USER, [ 'steal' => true ]
+				);
+				return $this->maintenanceUser;
 			}
 		}
 		return $user;
