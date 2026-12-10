@@ -127,21 +127,12 @@
 		"WikiAdmin": "SpecialWikiAdmin"
 	},
 	"APIModules": {
-		"bs-group-store": "BSApiGroupStore",
 		"bs-interwiki-store": "BSApiInterwikiStore",
-		"bs-wikipage-tasks": "BSApiWikiPageTasks",
-		"bs-wikipage-store": "BSApiWikiPageStore",
 		"bs-wikisubpage-treestore": "BSApiWikiSubPageTreeStore",
-		"bs-titlequery-store": "BSApiTitleQueryStore",
-		"bs-upload-license-store": "BSApiUploadLicenseStore",
 		"bs-category-treestore": "BSApiCategoryTreeStore",
-		"bs-watchlist-store": "BlueSpice\\Api\\Store\\Watchlist",
-		"bs-recentchanges-store": "BlueSpice\\Api\\Store\\RecentChanges",
 		"bs-task": "\\BlueSpice\\Api\\Task",
 		"bs-js-var-config": "\\BlueSpice\\Api\\JSConfigVarsApi",
-		"bs-templatelinks-store": "\\BlueSpice\\Api\\Store\\Templatelinks",
-		"bs-categorylinks-store": "\\BlueSpice\\Api\\Store\\Categorylinks",
-		"bs-linker": "\\BlueSpice\\Api\\Linker"
+		"bs-categorylinks-store": "\\BlueSpice\\Api\\Store\\Categorylinks"
 	},
 	"GroupPermissions": {
 		"*": {
@@ -209,8 +200,6 @@
 			"scripts": [
 				"bluespice.oojs/bluespice.ui.js",
 				"bluespice.oojs/ui/widget/StoreComboBoxInput.js",
-				"bluespice.oojs/ui/widget/StoreApiBoundComboBoxInput.js",
-				"bluespice.oojs/ui/widget/TitleComboBoxInput.js",
 				"bluespice.oojs/ui/widget/UserPicker.js",
 				"bluespice.oojs/ui/widget/KeyValueInputWidget.js",
 				"bluespice.oojs/ui/widget/JsonArrayInputWidget.js",
@@ -745,14 +734,10 @@
 		"BSApiTasksBase": "includes/api/BSApiTasksBase.php",
 		"BSApiExtJSStoreBase": "includes/api/BSApiExtJSStoreBase.php",
 		"BSApiExtJSDBTableStoreBase": "includes/api/BSApiExtJSDBTableStoreBase.php",
-		"BSApiGroupStore": "includes/api/BSApiGroupStore.php",
 		"BSApiInterwikiStore": "includes/api/BSApiInterwikiStore.php",
 		"JsonLicenses": "includes/JsonLicenses.php",
-		"BSApiUploadLicenseStore": "includes/api/BSApiUploadLicenseStore.php",
-		"BSApiWikiPageTasks": "includes/api/BSApiWikiPageTasks.php",
 		"BSApiWikiPageStore": "includes/api/BSApiWikiPageStore.php",
 		"BSApiWikiSubPageTreeStore": "includes/api/BSApiWikiSubPageTreeStore.php",
-		"BSApiTitleQueryStore": "includes/api/BSApiTitleQueryStore.php",
 		"BSApiCategoryTreeStore": "includes/api/BSApiCategoryTreeStore.php",
 		"BsInvalidNamespaceException": "includes/exception/InvalidNamespaceException.class.php",
 		"BSInvalidParamException": "includes/exception/BSInvalidParamException.php",
