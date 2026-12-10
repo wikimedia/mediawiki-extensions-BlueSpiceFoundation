@@ -27,11 +27,8 @@
 				"ImageExtensions": "\\BlueSpice\\ConfigDefinition\\ImageExtensions::getInstance",
 				"Favicon": "\\BlueSpice\\ConfigDefinition\\Favicon::getInstance"
 			},
-			"GraphicalListRegistry": {},
-			"ExtendedSiteToolRegistry": {},
 			"PageInfoElementRegistry": {},
 			"PageHeaderBeforeContentRegistry": {},
-			"TagRegistry": {},
 			"PermissionRegistry": {},
 			"RoleRegistry": {
 				"admin": "\\BlueSpice\\Permission\\Role\\Admin::factory",
@@ -52,11 +49,6 @@
 				"linklist": "\\BlueSpice\\Renderer\\LinkList::factory",
 				"userimage": "\\BlueSpice\\Renderer\\UserImage::factory",
 				"groupimage": "\\BlueSpice\\Renderer\\GroupImage::factory"
-			},
-			"SkinDataRendererRegistry": {
-				"bs_navigation_site": "\\BlueSpice\\Renderer\\TreeNavigation",
-				"bs_navigation_globalactions_general": "\\BlueSpice\\Renderer\\SimpleList",
-				"bs_navigation_globalactions_admin": "\\BlueSpice\\Renderer\\SimpleList"
 			},
 			"SettingPathRegistry": {
 				"feature": "bs-setting-path-feature",
@@ -79,7 +71,6 @@
 				"bs-readonly-warning": "\\BlueSpice\\AlertProvider\\ReadOnlyWarning::factory",
 				"bs-testsystem-warning": "\\BlueSpice\\AlertProvider\\TestsystemWarning::factory"
 			},
-			"LessVarsRegistry": {},
 			"TargetCacheRegistry": {
 				"title": "\\BlueSpice\\TargetCache\\Title"
 			},
@@ -398,9 +389,6 @@
 			"BlueSpice\\Hook\\LoadExtensionSchemaUpdates\\AddBlueSpice3SettingsAndMigrationMaintenanceScript::callback",
 			"BlueSpice\\Hook\\LoadExtensionSchemaUpdates\\AddBlueSpiceUserPropertiesMigrationMaintenanceScript::callback"
 		],
-		"ParserFirstCallInit": [
-			"BlueSpice\\Hook\\ParserFirstCallInit\\AddTags::callback"
-		],
 		"ExtensionTypes": "\\BlueSpice\\Hook\\ExtensionTypes\\AddBlueSpice::callback",
 		"PageSaveComplete": [
 			"\\BlueSpice\\Hook\\PageSaveComplete\\InvalidateArticleHelper::callback",
@@ -411,8 +399,6 @@
 		"ResourceLoaderGetConfigVars": [
 			"\\BlueSpice\\Hook\\ResourceLoaderGetConfigVars\\AddVersion::callback",
 			"\\BlueSpice\\Hook\\ResourceLoaderGetConfigVars\\AddBSGConfig::callback",
-			"\\BlueSpice\\Hook\\ResourceLoaderGetConfigVars\\AddGraphicalListRegistry::callback",
-			"\\BlueSpice\\Hook\\ResourceLoaderGetConfigVars\\AddExtendedSiteToolsRegistry::callback",
 			"\\BlueSpice\\Hook\\ResourceLoaderGetConfigVars\\AddAssetsPaths::callback"
 		],
 		"getUserPermissionsErrors": [
@@ -688,7 +674,7 @@
 		},
 		"ExtensionAttributeRegistryOverrides": {
 			"description": [
-				"Key is the full extension attribute name, e.g. `BlueSpiceFoundationLessVarsRegistry`",
+				"Key is the full extension attribute name, e.g. `BlueSpiceFoundationRendererRegistry`",
 				"Value is a array that supports three keys:",
 				"`set`: Contains an associative array that completely replaces the original value of the attribute.",
 				"`merge`: Contains an associative array the will be merged with the original value of the attribute. Will not be evaluated if `set` is defined.",

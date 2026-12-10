@@ -31,31 +31,6 @@ return [
 			$registry
 		);
 	},
-	'BSEntityConfigFactory' => static function ( MediaWikiServices $services ) {
-		$registry = new ExtensionAttributeBasedRegistry(
-			'BlueSpiceFoundationEntityRegistry'
-		);
-		return new \BlueSpice\EntityConfigFactory(
-			$registry,
-			$services->getConfigFactory()->makeConfig( 'bsg' )
-		);
-	},
-
-	'BSEntityFactory' => static function ( MediaWikiServices $services ) {
-		$registry = new ExtensionAttributeBasedRegistry(
-			'BlueSpiceFoundationEntityRegistry'
-		);
-		return new \BlueSpice\EntityFactory(
-			$registry,
-			$services->getService( 'BSEntityConfigFactory' ),
-			$services->getConfigFactory()->makeConfig( 'bsg' )
-		);
-	},
-
-	'BSTagFactory' => static function ( MediaWikiServices $services ) {
-		$registry = new ExtensionAttributeBasedRegistry( 'BlueSpiceFoundationTagRegistry' );
-		return new \BlueSpice\TagFactory( $registry );
-	},
 
 	'BSRoleFactory' => static function ( MediaWikiServices $services ) {
 		$roles = ExtensionRegistry::getInstance()->getAttribute(
@@ -103,17 +78,6 @@ return [
 		);
 
 		return new \BlueSpice\RendererFactory(
-			$registry,
-			$services->getConfigFactory()->makeConfig( 'bsg' )
-		);
-	},
-
-	'BSSkinDataRendererFactory' => static function ( MediaWikiServices $services ) {
-		$registry = new ExtensionAttributeBasedRegistry(
-			'BlueSpiceFoundationSkinDataRendererRegistry'
-		);
-
-		return new \BlueSpice\SkinDataRendererFactory(
 			$registry,
 			$services->getConfigFactory()->makeConfig( 'bsg' )
 		);
