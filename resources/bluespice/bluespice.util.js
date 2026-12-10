@@ -263,90 +263,6 @@
 		};
 	}
 
-	function _linker() {
-
-		/**
-		 * Example:
-		 *
-		 * linkDescs = {
-		 * 'page1': { 'target': mw.Title.newFromText( 'Some page' ) },
-		 * 'page2': { 'target': 'Some other page', 'text': 'Some label' },
-		 * 'page3': { 'target': 'Some page 2', 'attribs': { 'class': 'pill' } },
-		 * 'page4': { 'target': 'Some page 3', 'query': { 'action': 'history' }  },
-		 * 'page5': { 'target': 'Invalid|Title' }
-		 * };
-		 *
-		 * @param {Object} linkDescs
-		 * @return {Promise}
-		 */
-		this.makeLinks = function ( linkDescs ) {
-			const serializeableLinkDescs = {},
-				dfd = new $.Deferred(),
-				api = new mw.Api();
-
-			$.each( linkDescs, ( id, linkDesc ) => { // eslint-disable-line no-jquery/no-each-util
-				let targetText = linkDesc.target || '';
-
-				// Convert {mw.Title} object
-				if ( targetText.getPrefixedDb ) {
-					targetText = targetText.getPrefixedDb();
-				}
-
-				if ( targetText === '' ) {
-					return;
-				}
-
-				const serializeableLinkDesc = {
-					target: targetText,
-					text: linkDesc.text || null,
-					attribs: linkDesc.attribs || {},
-					query: linkDesc.query || {}
-				};
-
-				serializeableLinkDescs[ id ] = serializeableLinkDesc;
-			} );
-
-			api.get( {
-				action: 'bs-linker',
-				linkdescs: JSON.stringify( serializeableLinkDescs )
-			} )
-				.done( ( result ) => {
-					dfd.resolve( result.links );
-				} )
-				.fail( dfd.reject );
-
-			return dfd.promise();
-		};
-
-		/**
-		 * @param {mw.Title|string} target
-		 * @param {string} text
-		 * @param {Object} attribs
-		 * @param {Object} query
-		 * @return {Promise}
-		 */
-		this.makeLink = function ( target, text, attribs, query ) {
-			const dfd = new $.Deferred();
-			this.makeLinks( {
-				singlelink: {
-					target: target,
-					text: text,
-					attribs: attribs,
-					query: query
-				}
-			} )
-				.done( ( links ) => {
-					if ( links.singlelink ) {
-						dfd.resolve( links.singlelink );
-					} else {
-						dfd.reject();
-					}
-				} );
-
-			return dfd.promise();
-		};
-	}
-
 	function _timestampToAgeString( unixTimestamp ) {
 		// This is a js version of "adapter/Utility/FormatConverter.class.php" -> timestampToAgeString
 		// TODO: use PLURAL (probably wont work in mw 1.17)
@@ -776,8 +692,7 @@
 		convertDateToMWTimestamp: _convertDateToMWTimestamp,
 		convertMWTimestampToISO: _convertMWTimestampToISO,
 		convertISOToMWTimestamp: _convertISOToMWTimestamp,
-		convertMWTimestampToDate: _convertMWTimestampToDate,
-		linker: new _linker()
+		convertMWTimestampToDate: _convertMWTimestampToDate
 	};
 
 	// This allows us to have a confirm dialog be displayed
