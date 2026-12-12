@@ -35,7 +35,7 @@
 	"bs-exception-view-stacktrace-toggle-show-text": "Detailer vum Feeler weisen",
 	"bs-exception-view-stacktrace-toggle-hide-text": "Detailer vum Feeler verstoppen",
 	"bs-imageofotheruser": "Dir däerft kee Bild fir een anere Benotzer eroplueden.",
-	"bs-permissionerror": "Berechtigungs-Feeler!",
+	"bs-permissionerror": "Berechtegungsfeeler!",
 	"bs-filesystemhelper-no-directory": "<code>$1</code> ass kee valabele Repertoire.",
 	"bs-filesystemhelper-file-not-exists": "De Fichier <code>$1</code> gëtt et net.",
 	"bs-filesystemhelper-file-copy-error": "De Fichier <code>$1</code> konnt net kopéiert ginn.",
