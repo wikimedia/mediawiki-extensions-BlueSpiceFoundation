@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"باران",
 			"شاه زمان پټان"
 		]
 	},
@@ -11,7 +12,7 @@
 	"bs-filerepo-headerpagecategories": "وېشنيزې",
 	"bs-filerepo-headerfilewidth": "پراخوالی",
 	"bs-filerepo-headerfileheight": "لوړوالی",
-	"bs-filerepo-headerfilemimetype": "ميمې بڼه",
+	"bs-filerepo-headerfilemimetype": "ميمې ډول",
 	"bs-filerepo-headerfileusertext": "کارن",
 	"bs-filerepo-headerfileextension": "شاتاړی",
 	"bs-filerepo-headerfiletimestamp": "راپورته شو",
