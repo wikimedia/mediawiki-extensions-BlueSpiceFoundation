@@ -6,19 +6,13 @@
 		]
 	},
 	"apihelp-bs-task-param-format": "De Format vum Resultat.",
-	"bs-wikipage-tasks-error-page-not-valid": "Déi spezifizéiert Säit ass ongülteg.",
 	"bs-wikipage-tasks-setcategories-edit-summary": "Kategorie geännert.",
-	"bs-wikipage-tasks-error-page-edit-not-allowed": "Dir däerft d'Säit ''$1'' net änneren.",
 	"bs-wikipage-tasks-error-categories-not-valid": "Ongülteg {{PLURAL:$2|Kategorie|Kategorien}}: $1",
-	"bs-wikipage-tasks-setcategories-success": "D'Kategorie goufe festgeluecht.",
 	"apihelp-bs-wikisubpage-treestore-summary": "Liwwert d'Ënnersäite vun enger spezifescher Wikisäit",
 	"apihelp-bs-wikisubpage-treestore-param-options": "Lëscht vun den Optiounen",
-	"bs-wikipage-tasks-error-page-read-not-allowed": "Dir däerft d'Säit '$1' net liesen.",
-	"bs-wikipage-tasks-error-nothingtoremove": "Et gëtt keng Kategorie fir ewechzehuelen.",
 	"apihelp-bs-category-treestore-param-node": "E Pad vu Kategorien, déi mat schife Strécher getrennt sinn",
 	"bs-api-task-taskdata-help": "[$1 Schema], [$2 Beispiller vu Parameteren]",
 	"bs-api-task-taskData-page-title": "E valabelen Titel vun enger Wikisäit",
 	"apihelp-bs-js-var-config-param-format": "Format vum Resultat",
-	"apihelp-bs-categorylinks-store-param-page-id": "D'Säiten-ID vun der Säit",
-	"apihelp-bs-templatelinks-store-param-page-id": "D'Säiten-ID vun der Säit"
+	"apihelp-bs-categorylinks-store-param-page-id": "D'Säiten-ID vun der Säit"
 }
