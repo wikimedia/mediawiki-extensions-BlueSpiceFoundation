@@ -62,8 +62,6 @@
 	"bs-pref-anonuserimage": "Άβαταρ ανώνυμου χρήστη:",
 	"bs-pref-deleteduserimage": "Διαγεγραμμένο άβαταρ χρήστη:",
 	"bs-pref-testmode": "Ενεργοποίηση δοκιμαστικής λειτουργίας",
-	"bs-tag-input-desc": "Αξία του περιεχομένου στοιχείου",
-	"bs-tag-param-desc": "Αξία της απόδοσης στοιχείου '$1'",
 	"bs-parser-error-invalid-namespace": "Μη έγκυρος ονοματοχώρος: $1",
 	"bs-parser-error-invalid-title": "Μη έγκυρος τίτλος: $1",
 	"bs-validator-error-namespace-does-not-exist": "Ο ονοματοχώρος δεν υπάρχει: $1",

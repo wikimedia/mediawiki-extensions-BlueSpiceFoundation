@@ -74,7 +74,6 @@
 	"bs-bluespice": "BlueSpice",
 	"action-wikiadmin": "Realizar de pretzfachs adminstratius potencialament perilhosas, coma la gestion deis utilizaires, dei drechs d'accès e de la configuracion globala (extensions BlueSpice)",
 	"right-wikiadmin": "Realizar de pretzfachs adminstratius potencialament perilhosas, coma la gestion deis utilizaires, dei drechs d'accès e de la configuracion globala (extensions BlueSpice)",
-	"bs-notifications-agent-anon": "Utilizaire anonim",
 	"protect-level-editor": "Autorizar solament leis editors e leis administrators",
 	"right-editor": "Aprofichatz totei leis autorizacions dau ròtle « d'utilizaire » per lei paginas protegidas per de restriccions d'edicion quand lo sistèma de ròtles es activat",
 	"action-editor": "Aprofichatz totei leis autorizacions dau ròtle « d'utilizaire » per lei paginas protegidas per de restriccions d'edicion quand lo sistèma de ròtles es activat",

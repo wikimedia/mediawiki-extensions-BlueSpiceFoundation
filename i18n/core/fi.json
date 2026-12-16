@@ -81,7 +81,6 @@
 	"bs-bluespice-mediawiki": "BlueSpice MediaWiki",
 	"action-wikiadmin": "käyttää mahdollisesti vaarallisia ylläpitotoimenpiteitä, kuten käyttäjien, käyttöoikeuksien sekä julkisen määrittelyjen muokkaamista (BlueSpice-lajennukset)",
 	"right-wikiadmin": "Käyttää mahdollisesti vaarallisia ylläpitotoimenpiteitä, kuten käyttäjien, käyttöoikeuksien sekä julkisen määrittelyjen muokkaamista (BlueSpice-lajennukset)",
-	"bs-notifications-agent-anon": "anonyymi käyttäjä",
 	"protect-level-editor": "Salli vain seulojat ja ylläpitäjät",
 	"bs-pref-imageextensions-help": "Kuvatiedostotyypit joita tähän wikiin saa tallentaa. Mahdollisia web-kuvatiedostotyyppejä: gif, png, jpg, jpeg. Muita kuvatiedostotyyppejä: tiff, bmp"
 }
