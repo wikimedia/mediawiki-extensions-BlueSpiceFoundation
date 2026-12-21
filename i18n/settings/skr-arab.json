@@ -1,11 +1,23 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"bs-setting-path-feature": "خاص خوبیاں",
+	"bs-setting-path-extension": "ایکسٹینشن",
+	"bs-setting-path-package": "پیکیج",
 	"bs-setting-path-system": "نظام",
+	"bs-setting-path-dataanalysis": "ڈیٹا تجزیہ",
 	"bs-setting-path-editor": "ایڈیٹ کرݨ آلا",
+	"bs-setting-path-search": "ڳول اتے رہنمائی",
+	"bs-setting-path-personalisation": "ذاتی بݨاوݨ",
+	"bs-setting-path-skinning": "اسکن بݨاوݨ",
+	"bs-setting-path-customizing": "مرضی مطابق بݨاوݨ",
+	"bs-setting-path-contentstructuring": "مواد دی ساخت بݨاوݨ",
+	"bs-setting-path-communication": "ابلاغ",
+	"bs-setting-path-administration": "انتظام",
+	"bs-setting-path-qualityassurance": "معیار دی یقین دہانی",
 	"bs-setting-path-export": "ٻاہر بھیڄو"
 }

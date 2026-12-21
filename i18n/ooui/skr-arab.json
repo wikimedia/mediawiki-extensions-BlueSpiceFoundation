@@ -1,14 +1,34 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bs-ooui-field-tagmultiselect-input-placeholder": "نواں شامل کرو...",
+	"bs-ooui-key-value-input-widget-key-label": "کلید",
 	"bs-ooui-key-value-input-widget-value-label": "قدر",
+	"bs-ooui-key-value-input-widget-add-button-label": "شامل کرو",
+	"bs-ooui-key-value-input-widget-add-form-label": "نواں اندراج شامل کرو",
+	"bs-ooui-key-value-input-widget-error-message": "سارے لوڑھیندے فیلڈ مقرر کرݨے چاہیدے ہن!",
+	"bs-ooui-key-value-input-widget-no-values-label": "کوئی قدر مقرر کائنی!",
+	"bs-ooui-btn-dismiss-alert-title": "خارج کرو",
+	"bs-ooui-key-value-input-widget-section-label": "حصہ",
+	"bs-ooui-key-value-input-widget-add-section-label": "نواں حصہ شامل کرو",
 	"bs-ui-generic-save": "بچاؤ",
 	"bs-ui-generic-cancel": "منسوخ",
 	"bs-ui-generic-yes": "جیا",
 	"bs-ui-generic-no": "کو",
+	"bs-exportpages-dialog-title": "ورقے ہک مجموعے وچ برآمد کرو",
+	"bs-exportpages-success-text": "ورقے [[$1|$2]] وچ برآمد کیتے ڳئے",
+	"bs-save-as-collection-dialog-title": "ورقہ مجموعے دے طور تے محفوظ کرو",
 	"bs-ui-generic-close": "بند کرو",
+	"bs-pageexport-list-name-label": "لسٹ دا ناں",
+	"bs-pageexport-list-format-label": "فہرست دی شکل",
+	"bs-pageexport-list-format-plain-label": "سادہ متن",
+	"bs-pageexport-list-format-link-label": "لنک",
+	"bs-pageexport-overwrite-label": "اُتے لکھو",
+	"bs-export-search-summary-text": "PageExport ولوں بݨایا گیا",
+	"bs-pagecollection-prefix": "ورقہ مجموعہ",
 	"bs-util-alert-title": "اشارہ"
 }

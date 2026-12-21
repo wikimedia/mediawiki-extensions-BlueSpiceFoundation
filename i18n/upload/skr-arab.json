@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-upload-uploaddialogtitle": "فائل اپ لوڈ کرو",
+	"bs-upload-uploadbuttontext": "براؤز کرو",
+	"bs-upload-uploadfilefieldlabel": "فائل دا ناں",
+	"bs-upload-uploadfileemptytext": "نویں فائل شامل کرو...",
+	"bs-upload-uploaddestfilelabel": "منزل فائل دا ناں",
+	"bs-upload-allowedfiletypesare": "درست فائل قسماں ہن:",
+	"bs-upload-license": "لائسنس",
+	"bs-upload-uploadwatchthislabel": "ایں فائل تے نظر رکھو",
+	"bs-upload-uploadignorewarningslabel": "کہیں وی انتباہ کوں نظرانداز کرو",
+	"bs-upload-categories": "زمرے",
+	"bs-upload-upload-waitmessage": "اپ لوڈ جاری ہے...",
+	"bs-upload-error": "غلطی",
+	"bs-upload-descfilelabel": "تفصیل",
+	"bs-upload-error-long": "اپ لوڈ کرݨ دے عمل وچ غلطی",
+	"bs-upload-filetypenotsupported": "فائل قسم دی حمایت کائنی",
+	"bs-upload-details": "تفصیلات",
+	"bs-upload-uploadwarningdialog-title": "فائل اپلوڈ کرو: تنبیہاں",
+	"bs-upload-uploadwarningdialog-intro": "فائل اپلوڈ کرݨ دی کوشش ویلے ایہ تنبیہاں تھیاں",
+	"bs-upload-uploadwarningdialog-outro": "تنبیہاں نظر انداز کر تے فائل اپلوڈ کرݨ کیتے \"{{int:bs-extjs-ok}}\" تے کلک کرو، اپلوڈ فارم تے واپس ونڄݨ کیتے \"{{int:bs-extjs-cancel}}\" تے کلک کرو",
+	"bs-upload-uploadwarningdialog-warning-exists": "\"$1\" ناں آلی فائل پہلے کنوں موجود ہے",
+	"bs-upload-uploadwarningdialog-warning-duplicate": "ایں فائل دی {{PLURAL:$1|ہک نقل موجود ہے|نقلاں موجود ہن}}",
+	"bs-upload-uploadwarningdialog-warning-unknown": "کوڈ \"$1\" نال نامعلوم تنبیہ"
+}
