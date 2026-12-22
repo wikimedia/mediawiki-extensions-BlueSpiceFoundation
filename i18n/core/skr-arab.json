@@ -5,9 +5,6 @@
 			"Tauqeerkhansurani"
 		]
 	},
-	"bs-graphicallist-action-close": "بند کرو",
-	"bs-graphicallist-action-list": "فہرست",
-	"bs-graphicallist-action-preview": "پہلا ݙکھالا",
 	"bluespicefoundation-desc": "MediaWiki کوں انٹرپرائز کیتے تیار بݨیندی ہے",
 	"bs-ns_main": "(صفحے)",
 	"bs-ns_all": "(سارے)",
@@ -82,6 +79,9 @@
 	"bs-exttype-bluespice": "BlueSpice ایکسٹینشنز",
 	"bs-export-menu-print-text": "چھاپو",
 	"bs-export-menu-print-title": "صفحے دا چھاپݨ آلا ورژن ݙکھیندی ہے",
+	"bs-graphicallist-action-close": "بند کرو",
+	"bs-graphicallist-action-list": "فہرست",
+	"bs-graphicallist-action-preview": "پہلا ݙکھالا",
 	"bs-bluespice-mediawiki": "BlueSpice میڈیا وکی",
 	"bs-bluespice": "BlueSpice",
 	"action-wikiadmin": "انتظامی کم کرو، جیویں ورتن آلے سنبھالݨ، اجازتاں مقرر کرݨ تے عالمی ترتیباں بدلݨ (BlueSpice ایکسٹینشناں)",

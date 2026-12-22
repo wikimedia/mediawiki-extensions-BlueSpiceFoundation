@@ -6,11 +6,11 @@
 	},
 	"apihelp-bs-wikisubpage-treestore-param-options": "د خوښنو لړليک",
 	"apihelp-bs-upload-license-store-summary": "د دوتنې راپورته‌کولو لپاره ټول شته منښتليکونه لړليکوي",
+	"bs-api-task-taskData-page-title": "د ويکي مخ يو باوري سرليک",
+	"bs-api-task-wikipagetasks-taskData-categories": "د تارونو لړۍ. ارزښتونه بايد د باور وړ وېشنيزې نومونه وي.",
 	"apihelp-bs-js-var-config-param-format": "د پايلې بڼه",
 	"apihelp-bs-categorylinks-store-param-page-id": "د مخ مخ پېژند",
 	"apihelp-bs-templatelinks-store-summary": "کينډۍ ته د تړوني په گډون د مخ ټولې کينډۍ لړليکوي.",
 	"apihelp-bs-templatelinks-store-param-page-id": "د مخ مخ پېژند",
-	"apihelp-bs-linker-summary": "د تړونکي له‌خوا رامنځته شويو مخونو ته تړوني راگرځوي",
-	"bs-api-task-taskData-page-title": "د ويکي مخ يو باوري سرليک",
-	"bs-api-task-wikipagetasks-taskData-categories": "د تارونو لړۍ. ارزښتونه بايد د باور وړ وېشنيزې نومونه وي."
+	"apihelp-bs-linker-summary": "د تړونکي له‌خوا رامنځته شويو مخونو ته تړوني راگرځوي"
 }
