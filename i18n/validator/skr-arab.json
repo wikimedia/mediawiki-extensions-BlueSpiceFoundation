@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-validator-value-not-recognized": "قدر تے عمل کائنی کیتا ونڄ سڳدا",
+	"bs-validator-invalid-boolean": "جائز بولین کائنی",
+	"bs-validator-invalid-float": "جائز فلوٹ کائنی",
+	"bs-validator-invalid-integer": "جائز صحیح عدد کائنی",
+	"bs-validator-invalid-string": "جائز سٹرنگ کائنی",
+	"bs-validator-invalid-coordinate": "جائز نقاط کائنی",
+	"bs-validator-invalid-parameter": "ایہ پیرامیٹر اجازت ݙتا گیا کائنی",
+	"bs-validator-missing-required": "ایہ پیرامیٹر ضروری ہے"
+}
