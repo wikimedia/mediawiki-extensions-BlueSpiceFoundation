@@ -1,8 +1,25 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-filerepo-pagesize": "اندراجات فی ورقہ"
+	"bs-filerepo-pagesize": "اندراجات فی ورقہ",
+	"bs-filerepo-labelupload": "اپلوڈ",
+	"bs-filerepo-labelfilter": "چھاݨاں",
+	"bs-filerepo-headerfilename": "فائل دا ناں",
+	"bs-filerepo-headerfilesize": "سائز",
+	"bs-filerepo-headerpagecategories": "ونکیاں",
+	"bs-filerepo-headerfilewidth": "چوڑائی",
+	"bs-filerepo-headerfileheight": "اُچائی",
+	"bs-filerepo-headerfilemimetype": "MIME قسم",
+	"bs-filerepo-headerfileusertext": "ورتݨ آلا",
+	"bs-filerepo-headerfileextension": "ایکسٹینشن",
+	"bs-filerepo-headerfiletimestamp": "اپلوڈ تھیا",
+	"bs-filerepo-headerfilemediatype": "میڈیا قسم",
+	"bs-filerepo-headerfiledescription": "تفصیل",
+	"bs-filerepo-headerfilethumbnail": "تھمب نیل",
+	"bs-filerepo-yes": "جیا",
+	"bs-filerepo-no": "کو"
 }
