@@ -5,8 +5,8 @@
 		]
 	},
 	"apihelp-bs-wikisubpage-treestore-param-options": "د خوښنو لړليک",
-	"apihelp-bs-js-var-config-param-format": "د پايلې بڼه",
-	"apihelp-bs-categorylinks-store-param-page-id": "د مخ مخ پېژند",
 	"bs-api-task-taskData-page-title": "د ويکي مخ يو باوري سرليک",
-	"bs-api-task-wikipagetasks-taskData-categories": "د تارونو لړۍ. ارزښتونه بايد د باور وړ وېشنيزې نومونه وي."
+	"bs-api-task-wikipagetasks-taskData-categories": "د تارونو لړۍ. ارزښتونه بايد د باور وړ وېشنيزې نومونه وي.",
+	"apihelp-bs-js-var-config-param-format": "د پايلې بڼه",
+	"apihelp-bs-categorylinks-store-param-page-id": "د مخ مخ پېژند"
 }
