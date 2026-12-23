@@ -10,6 +10,7 @@
 			"FarsiNevis",
 			"Huji",
 			"Jeeputer",
+			"LProfo",
 			"Reza1615",
 			"Rtemis"
 		]
@@ -88,7 +89,7 @@
 	"bs-parser-error-invalid-category-title": "صفحه، یک ردهٔ معتبر نیست: $1",
 	"bs-exttype-bluespice": "افزونه‌های «چاشنی آبی»",
 	"bs-export-menu-print-text": "چاپ",
-	"bs-export-menu-print-title": "نسخهٔ قابل چاپ این صفحه را نمایش می‌دهد",
+	"bs-export-menu-print-title": "نسخهٔ چاپ‌پذیر این صفحه را نمایش می‌دهد",
 	"bs-graphicallist-action-close": "بستن",
 	"bs-graphicallist-action-list": "فهرست",
 	"bs-graphicallist-action-preview": "پیش‌نمایش",
