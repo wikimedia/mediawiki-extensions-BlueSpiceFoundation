@@ -5,6 +5,7 @@
 			"Volvox"
 		]
 	},
+	"apihelp-bs-store-param-limit": "Zuel vun de Resultater fir zeréckzeginn",
 	"apihelp-bs-task-param-format": "De Format vum Resultat.",
 	"bs-wikipage-tasks-setcategories-edit-summary": "Kategorie geännert.",
 	"bs-wikipage-tasks-error-categories-not-valid": "Ongülteg {{PLURAL:$2|Kategorie|Kategorien}}: $1",
