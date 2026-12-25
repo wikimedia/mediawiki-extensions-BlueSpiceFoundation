@@ -12,7 +12,7 @@
 	"apihelp-bs-wikisubpage-treestore-summary": "Liwwert d'Ënnersäite vun enger spezifescher Wikisäit",
 	"apihelp-bs-wikisubpage-treestore-param-options": "Lëscht vun den Optiounen",
 	"apihelp-bs-category-treestore-param-node": "E Pad vu Kategorien, déi mat schife Strécher getrennt sinn",
-	"bs-api-task-taskdata-help": "[$1 Schema], [$2 Beispiller vu Parameteren]",
+	"bs-api-task-taskdata-help": "[$1 Scheema], [$2 Parameterbeispiller]",
 	"bs-api-task-taskData-page-title": "E valabelen Titel vun enger Wikisäit",
 	"apihelp-bs-js-var-config-param-format": "Format vum Resultat",
 	"apihelp-bs-categorylinks-store-param-page-id": "D'Säiten-ID vun der Säit"
